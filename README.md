@@ -34,18 +34,18 @@ The notebooks are independent. Choose **Runtime → Run all** in Colab, or use J
 
 Find best responses, compute pure and mixed equilibria, and check for profitable deviations. Compare support enumeration with Lemke–Howson. An optional experiment traces how the initial population affects equilibrium selection under replicator dynamics.
 
-### 12.4 Programming exercise on reviewer incentives
+### 12.3 Programming exercise on reviewer incentives
 
-[![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/bkrishnamachari/blockchain-essentials/blob/main/game-theory/Blockchain-Essentials-12.4.ipynb)
+[![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/bkrishnamachari/blockchain-essentials/blob/main/game-theory/Blockchain-Essentials-12.3.ipynb)
 
-[View the exercise and saved results](game-theory/Blockchain-Essentials-12.4.ipynb)
+[View the exercise and saved results](game-theory/Blockchain-Essentials-12.3.ipynb)
 
 Use this notebook for the chapter-end programming exercise. Derive the two payoff matrices, check equilibrium behavior at three reward levels, reproduce the phase diagram and investigate imperfect reviewer accuracy. Work in a copy to keep your own predictions and plots.
 
-### 12.5 Mining rewards and elapsed time
+### 12.4 Mining rewards and elapsed time
 
-[![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/bkrishnamachari/blockchain-essentials/blob/main/game-theory/Blockchain-Essentials-12.5.ipynb)
+[![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/bkrishnamachari/blockchain-essentials/blob/main/game-theory/Blockchain-Essentials-12.4.ipynb)
 
-[View the guided Markov-chain exercise and results](game-theory/Blockchain-Essentials-12.5.ipynb)
+[View the guided Markov-chain exercise and results](game-theory/Blockchain-Essentials-12.4.ipynb)
 
 Calculate stationary probabilities, compare exact rewards with a simulation of 200,000 discoveries, and distinguish the share of accepted blocks from profit per hour. The example uses only Python, NumPy and Matplotlib.
