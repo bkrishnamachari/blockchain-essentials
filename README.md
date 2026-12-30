@@ -24,7 +24,7 @@ The simulation uses floating-point arithmetic and assumes exact token transfers.
 
 ## Chapter 12 · Game theory and mechanism design
 
-The notebooks are independent. Choose **Runtime → Run all** in Colab, or use Jupyter with Python 3, NumPy, SciPy, Matplotlib and Nashpy. The first cell installs Nashpy if needed. Both notebooks include saved outputs and numerical checks. No blockchain account or external dataset is required.
+The notebooks are independent. Choose **Runtime → Run all** in Colab, or use Jupyter with Python 3, NumPy, SciPy, Matplotlib and Nashpy. The first two notebooks install Nashpy if needed. The notebooks include saved outputs and numerical checks. No blockchain account or external dataset is required.
 
 ### 12.2 Computational game theory with Nashpy
 
@@ -41,3 +41,11 @@ Find best responses, compute pure and mixed equilibria, and check for profitable
 [View the exercise and saved results](game-theory/Blockchain-Essentials-12.4.ipynb)
 
 Use this notebook for the chapter-end programming exercise. Derive the two payoff matrices, check equilibrium behavior at three reward levels, reproduce the phase diagram and investigate imperfect reviewer accuracy. Work in a copy to keep your own predictions and plots.
+
+### 12.5 Mining rewards and elapsed time
+
+[![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/bkrishnamachari/blockchain-essentials/blob/main/game-theory/Blockchain-Essentials-12.5.ipynb)
+
+[View the guided Markov-chain exercise and results](game-theory/Blockchain-Essentials-12.5.ipynb)
+
+Calculate stationary probabilities, compare exact rewards with a simulation of 200,000 discoveries, and distinguish the share of accepted blocks from profit per hour. The example uses only Python, NumPy and Matplotlib.
