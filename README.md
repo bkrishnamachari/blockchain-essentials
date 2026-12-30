@@ -21,3 +21,23 @@ The notebook models a constant-product pool that retains the trading fee in its 
 | Fee accumulation | Track the reserve product over 100 alternating swaps. At a 0.3% fee, it grows by approximately 0.29873%. |
 
 The simulation uses floating-point arithmetic and assumes exact token transfers. It omits gas charges and integer rounding. The change in reserve product alone does not measure investment return.
+
+## Chapter 12 · Game theory and mechanism design
+
+The notebooks are independent. Choose **Runtime → Run all** in Colab, or use Jupyter with Python 3, NumPy, SciPy, Matplotlib and Nashpy. The first cell installs Nashpy if needed. Both notebooks include saved outputs and numerical checks. No blockchain account or external dataset is required.
+
+### 12.2 Computational game theory with Nashpy
+
+[![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/bkrishnamachari/blockchain-essentials/blob/main/game-theory/Blockchain-Essentials-12.2.ipynb)
+
+[View the tutorial and saved results](game-theory/Blockchain-Essentials-12.2.ipynb)
+
+Find best responses, compute pure and mixed equilibria, and check for profitable deviations. Compare support enumeration with Lemke–Howson. An optional experiment traces how the initial population affects equilibrium selection under replicator dynamics.
+
+### 12.4 Programming exercise on reviewer incentives
+
+[![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/bkrishnamachari/blockchain-essentials/blob/main/game-theory/Blockchain-Essentials-12.4.ipynb)
+
+[View the exercise and saved results](game-theory/Blockchain-Essentials-12.4.ipynb)
+
+Use this notebook for the chapter-end programming exercise. Derive the two payoff matrices, check equilibrium behavior at three reward levels, reproduce the phase diagram and investigate imperfect reviewer accuracy. Work in a copy to keep your own predictions and plots.
